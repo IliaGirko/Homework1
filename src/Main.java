@@ -8,5 +8,8 @@ public class Main {
         Book frog = new Book("Frog", king, 1982);
         crazyTrain.setYearOfPublication(2015);
 
+        System.out.println(levTolstoy);
+        System.out.println(frog);
+
     }
 }
